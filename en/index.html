@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bryan Córdova · Websites and systems for businesses</title>
-<meta name="claude:search" content="English version of the portfolio of a freelance web developer from Lima, Peru. A ring of real project screenshots surrounds the headline; below are screenshot strips per project, a gym panel where you can record a test payment, and how he works. Black, white and lime design set in Switzer.">
-<meta name="description" content="Bryan Córdova, developer in Lima, Peru. Management dashboards, editable websites and API integrations for businesses. Real projects with public code.">
+<meta name="description" content="Try a dental booking or record a gym payment using sample data. Explore four projects with public code.">
 <meta property="og:title" content="Bryan Córdova · Websites and systems for businesses">
-<meta property="og:description" content="Management dashboards, editable websites and API integrations. Lima, Peru.">
+<meta property="og:description" content="Try a dental booking or record a gym payment using sample data. Explore four projects with public code.">
 <meta property="og:image" content="https://scordovaalfaro-coder.github.io/img/w-zv-movil.webp">
 <meta property="og:url" content="https://scordovaalfaro-coder.github.io/en/">
+<link rel="canonical" href="https://scordovaalfaro-coder.github.io/en/">
+<link rel="alternate" hreflang="en" href="https://scordovaalfaro-coder.github.io/en/">
 <link rel="alternate" hreflang="es" href="https://scordovaalfaro-coder.github.io/">
 <link rel="preload" href="../fonts/switzer-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../fonts/switzer-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -88,40 +89,72 @@ img{display:block;max-width:100%;height:auto}
   .core .btn{width:100%}
   .top nav{gap:16px}.top nav a.opt{display:none}
 }
+
+/* Atajos a las dos pruebas. El anillo deja un corredor de lectura y tacto. */
+.skip{position:absolute;z-index:8;top:8px;left:16px;background:var(--accent);color:var(--bg);padding:12px 16px;transform:translateY(-160%)}
+.skip:focus{transform:none}
+.quick{display:flex;justify-content:center;gap:18px;margin-top:6px;max-width:100%;font-size:15px}
+.quick a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--muted)}
+.quick a:hover{color:var(--accent);text-decoration-color:currentColor}
+.core .btn{margin-top:20px}
+.lede{margin-top:18px;max-width:39ch}
+.hero{min-height:clamp(800px,100svh,1200px)}
+.core{width:min(620px,55vw);top:51%}
+.hero h1{font-size:clamp(42px,5.1vw,78px)}
+@media(min-width:761px) and (max-width:1050px){.hero{min-height:max(780px,96svh)}.lede{font-size:17px;max-width:36ch}.core{width:51vw}}
+@media(max-width:760px){
+  .top{padding:14px max(14px,3.6vw);font-size:clamp(13px,3.6vw,17px)}
+  .top b{white-space:nowrap}.top nav{gap:clamp(9px,3.2vw,17px)}
+  .hero{min-height:clamp(748px,100svh,940px)}
+  .core{width:min(86%,450px);top:51%}
+  .hero h1{font-size:clamp(30px,10.1vw,52px)}
+  .core .after{width:100%}
+  .lede{font-size:clamp(16px,4vw,18px);margin-top:14px;max-width:33ch}
+  .core .btn{width:auto;min-height:48px;padding:0 22px;margin-top:17px;font-size:16px}
+  .quick{font-size:clamp(13px,3.7vw,15px);gap:16px;margin-top:2px}
+  .ring{top:51%;height:clamp(600px,108vw,690px);transform:translateY(-50%)}
+  .ring li:not(.wide-only){top:var(--qy);left:var(--qx);width:clamp(52px,15vw,82px)}
+  .ring li:not(.wide-only):nth-of-type(4n+1){width:clamp(67px,20vw,95px)}
+  .tile.e a{overflow-wrap:anywhere}
+}
+@media(max-width:370px){.top nav a[href="#contacto"]{display:none}.top nav{gap:18px}.quick{gap:12px}}
+@media(hover:none){.hero.dim .ring li{opacity:1}.ring a:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 <header class="hero" id="inicio">
-  <div class="top"><b>Bryan Córdova</b><nav aria-label="Sections"><a href="#proyectos">Projects</a><a class="opt" href="#como-trabajo">How I work</a><a href="#contacto">Contact</a><a href="../" lang="es" hreflang="es">Español</a></nav></div>
+  <a href="#demos" class="skip">Jump to demos</a><div class="top"><b>Bryan Córdova</b><nav aria-label="Sections"><a href="#proyectos">Projects</a><a class="opt" href="#como-trabajo">How I work</a><a href="#contacto">Contact</a><a href="../" lang="es" hreflang="es">Español</a></nav></div>
   <ul class="ring" aria-label="Screens from my projects">
-    <li data-p="zv" style="--x:50.00%;--y:15.60%;--w:clamp(64px,6.94vw,125px);--r:0.0deg;--mx:50.00%;--my:calc(50% + -66.00vw);--mw:64px;--mr:0.0deg;--ar:640/480;--n:0"><a href="#zona-vip"><img src="../img/zv-panel.webp" width="640" height="480" alt="Zona VIP Gym dashboard: active members, classes and the month's income"></a></li>
+    <li data-p="zv" style="--qx:50.0%;--qy:8.0%;--x:50.00%;--y:15.60%;--w:clamp(64px,6.94vw,125px);--r:0.0deg;--mx:50.00%;--my:calc(50% + -66.00vw);--mw:64px;--mr:0.0deg;--ar:640/480;--n:0"><a href="#zona-vip"><img src="../img/zv-panel.webp" width="640" height="480" alt="Zona VIP Gym dashboard: active members, classes and the month's income"></a></li>
     <li class="wide-only" data-p="fb" style="--x:60.07%;--y:16.77%;--w:clamp(64px,7.84vw,141px);--r:8.4deg;--mx:50.00%;--my:calc(50% + -66.00vw);--mw:64px;--mr:0.0deg;--ar:640/480;--n:1"><a href="#futbol"><img src="../img/fb-1.webp" width="640" height="480" alt="Football server, sample data: line-ups"></a></li>
-    <li data-p="mep" style="--x:69.45%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:17.7deg;--mx:83.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:30.0deg;--ar:640/480;--n:2"><a href="#web-wordpress"><img src="../img/mep-0.webp" width="640" height="480" alt="Practice site for an engineering firm: home"></a></li>
+    <li data-p="mep" style="--qx:83.0%;--qy:8.0%;--x:69.45%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:17.7deg;--mx:83.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:30.0deg;--ar:640/480;--n:2"><a href="#web-wordpress"><img src="../img/mep-0.webp" width="640" height="480" alt="Practice site for an engineering firm: home"></a></li>
     <li class="wide-only" data-p="zv" style="--x:77.51%;--y:25.68%;--w:clamp(64px,9.40vw,169px);--r:29.0deg;--mx:83.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:30.0deg;--ar:400/533;--n:3"><a href="#zona-vip"><img src="../img/zv-movil-0.webp" width="400" height="533" alt="Zona VIP Gym on a phone: summary"></a></li>
-    <li data-p="fb" style="--x:83.69%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:107.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:30.0deg;--ar:420/540;--n:4"><a href="#futbol"><img src="../img/fbm-0.webp" width="420" height="540" alt="Football server on a phone, sample data: fixtures by date"></a></li>
+    <li data-p="fb" style="--qx:107.2%;--qy:16.0%;--x:83.69%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:107.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:30.0deg;--ar:420/540;--n:4"><a href="#futbol"><img src="../img/fbm-0.webp" width="420" height="540" alt="Football server on a phone, sample data: fixtures by date"></a></li>
     <li class="wide-only" data-p="mep" style="--x:87.57%;--y:41.10%;--w:clamp(64px,10.30vw,185px);--r:30.0deg;--mx:107.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:30.0deg;--ar:640/480;--n:5"><a href="#web-wordpress"><img src="../img/mep-editor.webp" width="640" height="480" alt="Practice site open in the Elementor editor"></a></li>
-    <li data-p="zv" style="--x:88.90%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:116.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:6"><a href="#zona-vip"><img src="../img/zv-socios.webp" width="640" height="480" alt="Zona VIP Gym members and memberships"></a></li>
+    <li data-p="zv" style="--qx:116.0%;--qy:50.0%;--x:88.90%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:116.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:6"><a href="#zona-vip"><img src="../img/zv-socios.webp" width="640" height="480" alt="Zona VIP Gym members and memberships"></a></li>
     <li class="wide-only" data-p="fb" style="--x:87.57%;--y:58.90%;--w:clamp(64px,10.30vw,185px);--r:-30.0deg;--mx:116.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:507/380;--n:7"><a href="#futbol"><img src="../img/fb-5.webp" width="507" height="380" alt="Football server, sample data: league table"></a></li>
-    <li data-p="mep" style="--x:83.69%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:107.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:-30.0deg;--ar:390/520;--n:8"><a href="#web-wordpress"><img src="../img/mepm-0.webp" width="390" height="520" alt="Practice site on a phone: home"></a></li>
+    <li data-p="mep" style="--qx:107.2%;--qy:84.0%;--x:83.69%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:107.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:-30.0deg;--ar:390/520;--n:8"><a href="#web-wordpress"><img src="../img/mepm-0.webp" width="390" height="520" alt="Practice site on a phone: home"></a></li>
     <li class="wide-only" data-p="zv" style="--x:77.51%;--y:74.32%;--w:clamp(64px,9.91vw,178px);--r:-29.0deg;--mx:107.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:-30.0deg;--ar:640/480;--n:9"><a href="#zona-vip"><img src="../img/zv-finanzas.webp" width="640" height="480" alt="Zona VIP Gym finance by day, week, fortnight, month and year"></a></li>
-    <li data-p="fb" style="--x:69.45%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:-17.7deg;--mx:83.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:-30.0deg;--ar:640/480;--n:10"><a href="#futbol"><img src="../img/fb-2.webp" width="640" height="480" alt="Football server, sample data: stats and xG"></a></li>
+    <li data-p="fb" style="--qx:83.0%;--qy:92.0%;--x:69.45%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:-17.7deg;--mx:83.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:-30.0deg;--ar:640/480;--n:10"><a href="#futbol"><img src="../img/fb-2.webp" width="640" height="480" alt="Football server, sample data: stats and xG"></a></li>
     <li class="wide-only" data-p="mep" style="--x:60.07%;--y:83.23%;--w:clamp(64px,10.36vw,186px);--r:-8.4deg;--mx:83.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:-30.0deg;--ar:640/480;--n:11"><a href="#web-wordpress"><img src="../img/mep-1.webp" width="640" height="480" alt="Practice site: disciplines section"></a></li>
-    <li data-p="zv" style="--x:50.00%;--y:84.40%;--w:clamp(64px,10.42vw,188px);--r:0.0deg;--mx:50.00%;--my:calc(50% + 66.00vw);--mw:88px;--mr:0.0deg;--ar:400/533;--n:12"><a href="#zona-vip"><img src="../img/zv-movil-1.webp" width="400" height="533" alt="Zona VIP Gym on a phone: members"></a></li>
+    <li data-p="zv" style="--qx:50.0%;--qy:92.0%;--x:50.00%;--y:84.40%;--w:clamp(64px,10.42vw,188px);--r:0.0deg;--mx:50.00%;--my:calc(50% + 66.00vw);--mw:88px;--mr:0.0deg;--ar:400/533;--n:12"><a href="#zona-vip"><img src="../img/zv-movil-1.webp" width="400" height="533" alt="Zona VIP Gym on a phone: members"></a></li>
     <li class="wide-only" data-p="fb" style="--x:39.93%;--y:83.23%;--w:clamp(64px,10.36vw,186px);--r:8.4deg;--mx:50.00%;--my:calc(50% + 66.00vw);--mw:88px;--mr:0.0deg;--ar:420/560;--n:13"><a href="#futbol"><img src="../img/fbm-1.webp" width="420" height="560" alt="Football server on a phone, sample data: line-ups"></a></li>
-    <li data-p="tu" style="--x:30.55%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:17.7deg;--mx:17.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:30.0deg;--ar:420/552;--n:14"><a href="#agenda-dental"><img src="../img/tu-paciente.webp" width="420" height="552" alt="Dental schedule: the patient books from their phone"></a></li>
+    <li data-p="tu" style="--qx:17.0%;--qy:92.0%;--x:30.55%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:17.7deg;--mx:17.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:30.0deg;--ar:420/552;--n:14"><a href="#agenda-dental"><img src="../img/tu-paciente.webp" width="420" height="552" alt="Dental schedule: the patient books from their phone"></a></li>
     <li class="wide-only" data-p="zv" style="--x:22.49%;--y:74.32%;--w:clamp(64px,9.91vw,178px);--r:29.0deg;--mx:17.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:30.0deg;--ar:640/480;--n:15"><a href="#zona-vip"><img src="../img/zv-pagos.webp" width="640" height="480" alt="Recent payments and the month's extra sales at Zona VIP Gym"></a></li>
-    <li data-p="tu" style="--x:16.31%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:-7.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:30.0deg;--ar:640/413;--n:16"><a href="#agenda-dental"><img src="../img/tu-agenda.webp" width="640" height="413" alt="Dental schedule, sample data: the day's appointments by practitioner"></a></li>
+    <li data-p="tu" style="--qx:-7.2%;--qy:84.0%;--x:16.31%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:-7.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:30.0deg;--ar:640/413;--n:16"><a href="#agenda-dental"><img src="../img/tu-agenda.webp" width="640" height="413" alt="Dental schedule, sample data: the day's appointments by practitioner"></a></li>
     <li class="wide-only" data-p="mep" style="--x:12.43%;--y:58.90%;--w:clamp(64px,10.30vw,185px);--r:30.0deg;--mx:-7.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:30.0deg;--ar:390/520;--n:17"><a href="#web-wordpress"><img src="../img/mepm-1.webp" width="390" height="520" alt="Practice site on a phone: disciplines"></a></li>
-    <li data-p="zv" style="--x:11.10%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:-16.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:18"><a href="#zona-vip"><img src="../img/zv-login.webp" width="640" height="480" alt="Zona VIP Gym dashboard sign-in"></a></li>
+    <li data-p="zv" style="--qx:-16.0%;--qy:50.0%;--x:11.10%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:-16.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:18"><a href="#zona-vip"><img src="../img/zv-login.webp" width="640" height="480" alt="Zona VIP Gym dashboard sign-in"></a></li>
     <li class="wide-only" data-p="fb" style="--x:12.43%;--y:41.10%;--w:clamp(64px,10.30vw,185px);--r:-30.0deg;--mx:-16.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:19"><a href="#futbol"><img src="../img/fb-3.webp" width="640" height="480" alt="Football server, sample data: match events"></a></li>
-    <li data-p="tu" style="--x:16.31%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:-7.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:-30.0deg;--ar:440/314;--n:20"><a href="#agenda-dental"><img src="../img/tu-recordatorio.webp" width="440" height="314" alt="Dental schedule: WhatsApp reminder ready to confirm"></a></li>
+    <li data-p="tu" style="--qx:-7.2%;--qy:16.0%;--x:16.31%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:-7.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:-30.0deg;--ar:440/314;--n:20"><a href="#agenda-dental"><img src="../img/tu-recordatorio.webp" width="440" height="314" alt="Dental schedule: WhatsApp reminder ready to confirm"></a></li>
     <li class="wide-only" data-p="zv" style="--x:22.49%;--y:25.68%;--w:clamp(64px,9.40vw,169px);--r:-29.0deg;--mx:-7.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:-30.0deg;--ar:400/533;--n:21"><a href="#zona-vip"><img src="../img/zv-movil-2.webp" width="400" height="533" alt="Zona VIP Gym on a phone: finance"></a></li>
-    <li data-p="tu" style="--x:30.55%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:-17.7deg;--mx:17.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:-30.0deg;--ar:420/560;--n:22"><a href="#agenda-dental"><img src="../img/tu-movil.webp" width="420" height="560" alt="Dental schedule on a phone"></a></li>
+    <li data-p="tu" style="--qx:17.0%;--qy:8.0%;--x:30.55%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:-17.7deg;--mx:17.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:-30.0deg;--ar:420/560;--n:22"><a href="#agenda-dental"><img src="../img/tu-movil.webp" width="420" height="560" alt="Dental schedule on a phone"></a></li>
     <li class="wide-only" data-p="mep" style="--x:39.93%;--y:16.77%;--w:clamp(64px,7.84vw,141px);--r:-8.4deg;--mx:17.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:-30.0deg;--ar:640/480;--n:23"><a href="#web-wordpress"><img src="../img/mep-2.webp" width="640" height="480" alt="Practice site: interactive plan by specialty"></a></li>
   </ul>
   <div class="core">
-    <h1 class="lines"><span class="line"><span data-line style="--i:0">Custom websites</span></span><span class="line"><span data-line style="--i:1">for businesses</span></span></h1>
+    <h1 class="lines"><span class="line"><span data-line style="--i:0">Websites &amp; tools</span></span><span class="line"><span data-line style="--i:1">for businesses</span></span></h1>
     <div class="after">
-      <p class="lede" id="lede" aria-live="polite">I'm Bryan Córdova, a developer in Lima, Peru. I build management dashboards, websites you can edit yourself and API integrations.</p>
+      <p class="lede" id="lede" aria-live="polite">I’m Bryan Córdova, a developer based in Lima. I build booking tools, payment dashboards and websites you can edit yourself.</p>
       <a class="btn" href="#contacto">Tell me about your project</a>
+      <nav id="demos" tabindex="-1" class="quick" aria-label="Try the demos"><a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/">Dental booking</a><a href="#probar">Gym payment</a></nav>
     </div>
   </div>
 </header>
@@ -136,6 +169,11 @@ img{display:block;max-width:100%;height:auto}
 .strip figure{flex:0 0 72.6vw;margin:0;scroll-snap-align:center;aspect-ratio:1046/600;background:var(--field-step);overflow:clip}
 .strip img,.strip video{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform 700ms var(--ease-soft)}
 .strip figure:hover img{transform:scale(1.02)}
+#agenda-dental .strip figure{position:relative}
+.live-preview:not([hidden]){display:block;position:absolute;inset:0;overflow:hidden;background:#f5f8f8}
+.live-preview iframe{display:block;border:0;pointer-events:none;transform-origin:0 0}
+.live-preview:focus-visible{outline:3px solid #0f766e;outline-offset:-4px}
+.live-preview:hover{box-shadow:inset 0 0 0 2px #0f766e}
 .strip-nav{grid-column:10/13;grid-row:1/3;display:flex;gap:8px;justify-content:flex-end;align-self:start}
 .strip-nav button{width:48px;height:48px;border:0;background:var(--field-step);color:var(--field-ink);font:inherit;cursor:pointer;transition:background-color 160ms,transform 160ms var(--ease-out)}
 .strip-nav button:hover{background:var(--accent)}.strip-nav button:active{transform:scale(.94)}
@@ -152,7 +190,11 @@ img{display:block;max-width:100%;height:auto}
 .dot.half{background:#c98a00}
 @media (max-width:760px){
   .strip{gap:10px;padding:0 11vw}
-  .strip figure{flex-basis:78vw;aspect-ratio:4/5}
+  .strip figure{flex-basis:84vw;aspect-ratio:1046/600}
+  .strip{padding-inline:8vw}
+  #agenda-dental .strip figure{aspect-ratio:390/720}
+  .strip img,.strip video{object-fit:contain;object-position:center}
+  .go a{min-height:44px}
   .facts{grid-template-columns:1fr 1fr;row-gap:6px}
   .strip-nav{grid-column:1/-1;grid-row:1;justify-content:flex-start;margin-bottom:10px}
   .facts h3{grid-column:1/2;grid-row:2}.facts .yr{grid-column:2/3;grid-row:2}.facts .st{grid-column:1/2;grid-row:3}.facts .cl{grid-column:2/3;grid-row:3}
@@ -174,16 +216,16 @@ img{display:block;max-width:100%;height:auto}
       <h3 id="t-zona-vip" data-reveal>Zona VIP Gym <span>management dashboard</span></h3>
       <p class="st" data-reveal style="--d:1"><span class="dot"></span>Working</p>
       <p class="yr" data-reveal style="--d:2">2026</p>
-      <p class="cl" data-reveal style="--d:3">A gym in Lima, shown with permission</p>
-      <p class="desc" data-reveal style="--d:2">Staff record members and payments in cash, Yape, Plin (Peruvian mobile wallets) or card; the system works out expiry dates and shows income for the day, week, fortnight, month and year. It installs on a phone like an app. <span style="color:var(--field-muted)">Node.js, Express, PostgreSQL, JWT.</span></p>
-      <p class="go" data-reveal style="--d:3"><a href="https://github.com/scordovaalfaro-coder/zona-vip-gym-panel">View the code on GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
+      <p class="cl" data-reveal style="--d:3">Commissioned by a gym in Lima</p>
+      <p class="desc" data-reveal style="--d:2">Staff record members and payments in cash, Yape, Plin (Peruvian mobile wallets) or card. The system works out expiry dates and shows income for the day, week, fortnight, month and year. It installs on a phone like an app. <span style="color:var(--field-muted)">Node.js, Express, PostgreSQL, JWT.</span></p>
+      <p class="go" data-reveal style="--d:3"><a href="#probar">Try a payment</a> <a href="https://github.com/scordovaalfaro-coder/zona-vip-gym-panel">View the code on GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
     </div>
   </article>
   <article class="proj" id="agenda-dental" aria-labelledby="t-agenda-dental">
     <div class="strip" tabindex="0" aria-label="Screenshots of Dental schedule" data-reveal>
-      <figure><img src="../img/w-tu-paciente.webp" width="1100" height="631" loading="lazy" alt="Patient view for booking an appointment"></figure>
-      <figure><img src="../img/w-tu-agenda.webp" width="1100" height="631" loading="lazy" alt="Dental schedule with a new online booking, sample data"></figure>
-      <figure><img src="../img/w-tu-dia.webp" width="1100" height="582" loading="lazy" alt="Tomorrow's appointments by practitioner, with free slots"></figure>
+      <figure><img src="../img/w-tu-paciente.webp" width="1100" height="631" loading="lazy" alt="Patient view for booking an appointment"><a class="live-preview" href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/#paciente" aria-label="Try patient booking" hidden></a></figure>
+      <figure><img src="../img/w-tu-agenda.webp" width="1100" height="631" loading="lazy" alt="Dental schedule with a new online booking, sample data"><a class="live-preview" href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/" aria-label="Open the appointment schedule" hidden></a></figure>
+      
     </div>
     <div class="facts">
       <div class="strip-nav"><button class="prev" type="button" aria-label="Previous screenshot of Dental schedule">&#8592;</button><button class="next" type="button" aria-label="Next screenshot of Dental schedule">&#8594;</button></div>
@@ -191,14 +233,14 @@ img{display:block;max-width:100%;height:auto}
       <p class="st" data-reveal style="--d:1"><span class="dot"></span>Live demo, sample data</p>
       <p class="yr" data-reveal style="--d:2">2026</p>
       <p class="cl" data-reveal style="--d:3">A demo for dental practices</p>
-      <p class="desc" data-reveal style="--d:2">Reception sees the day by practitioner, confirms with WhatsApp reminders and fills free slots. Patients book from their phone and the appointment appears on the schedule at once. The demo is in Spanish; you can try it right now. <span style="color:var(--field-muted)">HTML, CSS and JavaScript.</span></p>
-      <p class="go" data-reveal style="--d:3"><a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/">Try the demo <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a> <a href="https://github.com/scordovaalfaro-coder/turnos-consultorio-demo">View the code on GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
+      <p class="desc" data-reveal style="--d:2">Book a visit as a patient, then find it in the reception schedule. Search by name, reschedule the appointment and copy a reminder. This Spanish-language demo uses sample data and resets on reload. <span style="color:var(--field-muted)">HTML, CSS and JavaScript.</span></p>
+      <p class="go" data-reveal style="--d:3"><a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/">Open schedule <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a> <a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/#paciente">Book as patient</a> <a href="https://github.com/scordovaalfaro-coder/turnos-consultorio-demo">View the code on GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
     </div>
   </article>
   <article class="proj" id="futbol" aria-labelledby="t-futbol">
     <div class="strip" tabindex="0" aria-label="Screenshots of Football MCP Server" data-reveal>
       <figure><img src="../img/w-fb-h2h.webp" width="829" height="476" loading="lazy" alt="Head-to-head record, sample data"></figure>
-      <figure><video src="../img/futbol-demo.mp4" poster="../img/futbol-demo.webp" width="1046" height="600" muted loop playsinline autoplay preload="metadata" aria-label="Video: the server's test page querying recent form, head-to-head, stats and table, with sample data"></video></figure>
+      <figure><video controls src="../img/futbol-demo.mp4" poster="../img/futbol-demo.webp" width="1046" height="600" muted loop playsinline preload="metadata" aria-label="Video: the server's test page querying recent form, head-to-head, stats and table, with sample data"></video></figure>
       <figure><img src="../img/w-fb-stats.webp" width="829" height="476" loading="lazy" alt="Match stats with xG, sample data"></figure>
       <figure><img src="../img/w-fb-tabla.webp" width="660" height="379" loading="lazy" alt="League table, sample data"></figure>
     </div>
@@ -326,39 +368,39 @@ img{display:block;max-width:100%;height:auto}
   <div class="try" id="probar">
     <div class="txt">
       <h2 data-reveal>Record a payment</h2>
-      <p data-reveal style="--d:1">This is how Zona VIP's staff record a payment: the member, the plan and how they paid. The system works out the expiry date and adds it to the day's income.</p>
-      <p data-reveal style="--d:2">Try it with any name. The panel is in Spanish, as the gym uses it; it runs in your browser with sample data and saves nothing.</p>
+      <p data-reveal style="--d:1">Choose a plan and a payment method. Record a payment to see the membership expiry date and the new daily total.</p>
+      <p data-reveal style="--d:2">Use a sample name. This simulation resets on reload. No money changes hands.</p>
     </div>
     <div class="demo" data-reveal style="--d:2">
       <div data-ui class="zv">
-        <div class="bar"><i aria-hidden="true"></i>Zona VIP Gym<em>Panel · demostración</em></div>
+        <div class="bar"><i aria-hidden="true"></i>Zona VIP Gym<em>Demo dashboard</em></div>
         <div class="kpis" aria-live="polite">
-          <div class="kpi"><small>Ingresos de hoy</small><strong id="k-total">S/ 130</strong></div>
-          <div class="kpi"><small>Pagos de hoy</small><strong id="k-count">2</strong></div>
-          <div class="kpi"><small>Por Yape</small><strong id="k-yape">S/ 80</strong></div>
+          <div class="kpi"><small>Today’s income</small><strong id="k-total">S/ 130</strong></div>
+          <div class="kpi"><small>Payments today</small><strong id="k-count">2</strong></div>
+          <div class="kpi"><small>Via Yape</small><strong id="k-yape">S/ 80</strong></div>
         </div>
         <form id="pay" novalidate>
-          <div><label for="p-name">Socio</label><input id="p-name" name="nombre" autocomplete="off" placeholder="Nombre del socio" value="Lucía Ramos"></div>
-          <fieldset><legend>Método</legend><div class="chips" id="p-met">
-            <label><input type="radio" name="metodo" value="Efectivo">Efectivo</label>
+          <div><label for="p-name">Member</label><input id="p-name" name="nombre" maxlength="40" autocomplete="off" placeholder="Member name" value="Lucía Ramos"></div>
+          <fieldset><legend>Method</legend><div class="chips" id="p-met">
+            <label><input type="radio" name="metodo" value="Cash">Cash</label>
             <label><input type="radio" name="metodo" value="Yape" checked>Yape</label>
             <label><input type="radio" name="metodo" value="Plin">Plin</label>
-            <label><input type="radio" name="metodo" value="Tarjeta">Tarjeta</label>
+            <label><input type="radio" name="metodo" value="Card">Card</label>
           </div></fieldset>
           <fieldset class="plan"><legend>Plan</legend><div class="chips" id="p-plan">
-            <label><input type="radio" name="plan" value="Matrícula mensual|80|30" checked>Mensual · S/ 80</label>
-            <label><input type="radio" name="plan" value="Matrícula quincenal|50|15">Quincenal · S/ 50</label>
-            <label><input type="radio" name="plan" value="Matrícula semanal|25|7">Semanal · S/ 25</label>
-            <label><input type="radio" name="plan" value="Pase EX LOCAL|15|1">Pase del día · S/ 15</label>
+            <label><input type="radio" name="plan" value="Monthly|80|30" checked>Monthly · S/ 80</label>
+            <label><input type="radio" name="plan" value="15 days|50|15">15 days · S/ 50</label>
+            <label><input type="radio" name="plan" value="Weekly|25|7">Weekly · S/ 25</label>
+            <label><input type="radio" name="plan" value="Day pass|15|1">Day pass · S/ 15</label>
           </div></fieldset>
-          <div class="row"><button type="submit">Registrar pago</button><span class="msg" id="p-msg" role="status">Vence el <b id="p-vence">en 30 días</b></span></div>
+          <div class="row"><button type="submit">Record payment</button><span class="msg" id="p-msg" role="status">Expires on <b id="p-vence">in 30 days</b></span></div>
         </form>
         <table>
-          <caption>Pagos de hoy</caption>
-          <thead><tr><th>Socio</th><th class="hide-s">Plan</th><th>Método</th><th>Vence</th><th class="n">Monto</th></tr></thead>
+          <caption>Payments today</caption>
+          <thead><tr><th>Member</th><th class="hide-s">Plan</th><th>Method</th><th>Expires</th><th class="n">Amount</th></tr></thead>
           <tbody id="p-rows">
-            <tr><td>Thiago Navarro</td><td class="hide-s">Mensual</td><td>Yape</td><td data-days="30">en 30 días</td><td class="n">S/ 80</td></tr>
-            <tr><td>Ximena León</td><td class="hide-s">Quincenal</td><td>Efectivo</td><td data-days="15">en 15 días</td><td class="n">S/ 50</td></tr>
+            <tr><td>Thiago Navarro</td><td class="hide-s">Monthly</td><td>Yape</td><td data-days="30">in 30 days</td><td class="n">S/ 80</td></tr>
+            <tr><td>Ximena León</td><td class="hide-s">15 days</td><td>Cash</td><td data-days="15">in 15 days</td><td class="n">S/ 50</td></tr>
           </tbody>
         </table>
       </div>
@@ -520,11 +562,11 @@ mep-wordpress-demo $ npm test
   </div>
   <h2 id="h-contact" data-reveal>Tell me about your project</h2>
   <form class="bar3" id="mail" action="https://wa.me/51923200764" method="get" data-reveal style="--d:1">
-    <label class="sr" for="c-name">Your name</label><input id="c-name" name="nombre" placeholder="Your name" autocomplete="name">
+    <label class="sr" for="c-name">Your name</label><input id="c-name" name="nombre" maxlength="60" placeholder="Your name" autocomplete="name">
     <label class="sr" for="c-need">What you need</label><input id="c-need" name="necesito" placeholder="What you need" autocomplete="off">
     <button type="submit">Message me on WhatsApp</button>
   </form>
-  <div class="small3"><p>WhatsApp opens with your message ready to send. The price depends on what you need; we can talk it over with no commitment.</p><p>Or write to me on <a href="https://wa.me/51923200764?text=Hi%20Bryan%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20tell%20you%20about%20a%20project.">WhatsApp, +51 923 200 764</a> or at <a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro@gmail.com</a></p></div>
+  <div class="small3"><p>WhatsApp opens with your message ready to send. Pricing depends on the scope. We can discuss it with no commitment.</p><p>Or write to me on <a href="https://wa.me/51923200764?text=Hi%20Bryan%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20tell%20you%20about%20a%20project.">WhatsApp, +51 923 200 764</a> or at <a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro@gmail.com</a></p></div>
 </section>
 </main>
 
@@ -561,7 +603,7 @@ footer{background:var(--bg);padding:10px}
 <script>
 {
   // Reveal once on entry
-  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+  const io = !window.IntersectionObserver ? {observe:el=>el.classList.add("is-in")} : new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
   document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
 
   // Hero: pointing at a frame names its project
@@ -572,12 +614,36 @@ footer{background:var(--bg);padding:10px}
   const items = [...hero.querySelectorAll('.ring li')];
   const on = (li) => { const p = li.dataset.p; hero.classList.add('dim'); items.forEach((x) => x.classList.toggle('on', x.dataset.p === p)); lede.innerHTML = names[p]; };
   const off = () => { hero.classList.remove('dim'); items.forEach((x) => x.classList.remove('on')); lede.innerHTML = base; };
-  items.forEach((li) => { li.addEventListener('pointerenter', () => on(li)); li.addEventListener('pointerleave', off); li.addEventListener('focusin', () => on(li)); li.addEventListener('focusout', off); });
+  items.forEach((li) => { li.addEventListener('pointerenter', (e) => { if(e.pointerType === 'mouse') on(li); }); li.addEventListener('pointerleave', off); li.addEventListener('focusin', () => on(li)); li.addEventListener('focusout', off); });
 
+  // Scale the public demo inside a link. Keep the still previews offline.
+  if (location.protocol==='https:' && 'ResizeObserver' in window){
+    document.querySelectorAll('.live-preview').forEach(link=>{
+      const preview=document.createElement('iframe');
+      preview.title=link.getAttribute('aria-label');
+      preview.tabIndex=-1;
+      preview.setAttribute('aria-hidden','true');
+      preview.setAttribute('inert','');
+      preview.setAttribute('sandbox','allow-scripts');
+      preview.setAttribute('scrolling','no');
+      preview.loading='lazy';
+      preview.src=link.href;
+      link.appendChild(preview);link.hidden=false;
+      const resize=()=>{
+        const w=link.clientWidth;
+        if(!w)return;
+        const target=link.clientHeight>w?390:1440;
+        preview.width=target;
+        preview.height=Math.ceil(link.clientHeight*target/w);
+        preview.style.transform='scale('+(w/target)+')';
+      };
+      new ResizeObserver(resize).observe(link);resize();
+    });
+  }
   // Work strips: start on the second picture so both neighbours show
   document.querySelectorAll('.strip').forEach((s) => {
     const figs = s.querySelectorAll('figure');
-    const go = (i) => { const f = figs[Math.max(0, Math.min(figs.length - 1, i))]; s.scrollTo({ left: f.offsetLeft - (s.clientWidth - f.clientWidth) / 2, behavior: 'smooth' }); };
+    const go = (i) => { const f = figs[(i + figs.length) % figs.length]; s.scrollTo({ left: f.offsetLeft - (s.clientWidth - f.clientWidth) / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
     const cur = () => { let best = 0, d = Infinity; figs.forEach((f, i) => { const c = f.offsetLeft + f.clientWidth / 2 - s.scrollLeft - s.clientWidth / 2; if (Math.abs(c) < d) { d = Math.abs(c); best = i; } }); return best; };
     if (figs[1]) s.scrollLeft = figs[1].offsetLeft - (s.clientWidth - figs[1].clientWidth) / 2;
     const nav = s.parentElement.querySelector('.strip-nav');
@@ -587,30 +653,30 @@ footer{background:var(--bg);padding:10px}
   });
 
   // Live panel: register a payment
-  const fmtDate = (days) => { const d = new Date(); d.setDate(d.getDate() + days); return d.toLocaleDateString('es-PE', { day: 'numeric', month: 'short' }); };
+  const fmtDate = (days) => { const d = new Date(Date.now()+days*86400000); return d.toLocaleDateString('en-US', { day: 'numeric', month: 'short', timeZone:'America/Lima' }); };
   document.querySelectorAll('#p-rows td[data-days]').forEach((td) => { td.textContent = fmtDate(+td.dataset.days); });
   const form = document.getElementById('pay');
   const plan = () => form.querySelector('input[name=plan]:checked').value.split('|');
   const msgEl = document.getElementById('p-msg');
-  const upd = () => { msgEl.innerHTML = 'Vence el <b>' + fmtDate(+plan()[2]) + '</b>'; };
+  const upd = () => { msgEl.innerHTML = 'Expires on <b>' + fmtDate(+plan()[2]) + '</b>'; };
   form.addEventListener('change', upd); upd();
   let total = 130, count = 2, yape = 80;
   const flash = (el, v) => { el.textContent = v; el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 700); };
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const name = form.nombre.value.trim();
+    const name = form.elements.namedItem('nombre').value.trim();
     const msg = document.getElementById('p-msg');
-    if (!name) { msg.textContent = 'Escribe el nombre del socio para registrar el pago.'; form.nombre.focus(); return; }
+    if (!name) { msg.textContent = 'Enter the member’s name to record a payment.'; form.elements.namedItem('nombre').focus(); return; }
     const [concepto, monto, dias] = plan();
     const met = form.querySelector('input[name=metodo]:checked').value;
     const tr = document.createElement('tr'); tr.className = 'new';
-    tr.innerHTML = `<td>${esc(name.slice(0, 40))}</td><td class="hide-s">${esc(concepto.replace('Matrícula ', '').replace(/^./, (c) => c.toUpperCase()))}</td><td>${esc(met)}</td><td>${fmtDate(+dias)}</td><td class="n">S/ ${monto}</td>`;
+    tr.innerHTML = `<td>${esc(name.slice(0, 40))}</td><td class="hide-s">${esc(concepto)}</td><td>${esc(met)}</td><td>${fmtDate(+dias)}</td><td class="n">S/ ${monto}</td>`;
     document.getElementById('p-rows').prepend(tr);
     total += +monto; count += 1; if (met === 'Yape') yape += +monto;
     flash(document.getElementById('k-total'), 'S/ ' + total); flash(document.getElementById('k-count'), String(count)); flash(document.getElementById('k-yape'), 'S/ ' + yape);
-    msg.innerHTML = `Registrado: ${esc(name.slice(0, 40))}, S/ ${monto} por ${esc(met)}. Vence el <b>${fmtDate(+dias)}</b>`;
-    form.nombre.value = ''; form.nombre.focus();
+    msg.innerHTML = `Recorded for ${esc(name.slice(0, 40))}, S/ ${monto} via ${esc(met)}. Expires on <b>${fmtDate(+dias)}</b>`;
+    form.elements.namedItem('nombre').value = ''; form.elements.namedItem('nombre').focus();
   });
 
   // Contact: open mail with the message ready
@@ -621,6 +687,18 @@ footer{background:var(--bg);padding:10px}
     const msg = 'Hi Bryan' + (n ? ", I'm " + n : '') + '. I saw your portfolio' + (q ? ' and I need ' + q : " and I'd like to tell you about a project") + '.';
     window.open('https://wa.me/51923200764?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
+
+  const clip=document.querySelector('.strip video');
+  if(clip && !matchMedia('(prefers-reduced-motion:reduce)').matches && window.IntersectionObserver){
+    const active=new IntersectionObserver(entries=>{
+      for(const entry of entries){
+        if(entry.isIntersecting && !clip.dataset.seen){
+          clip.dataset.seen='1';clip.play().catch(()=>{});
+        }else if(!entry.isIntersecting)clip.pause();
+      }
+    },{threshold:0.4});
+    active.observe(clip);
+  }
 
   // Local time in Lima
   const clock = document.getElementById('clock');
