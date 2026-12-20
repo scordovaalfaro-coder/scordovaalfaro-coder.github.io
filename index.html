@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bryan Córdova · Webs y sistemas para negocios</title>
-<meta name="claude:search" content="Portafolio de un desarrollador web freelance de Lima. Un anillo de capturas reales de sus proyectos rodea el titular; abajo hay tiras de capturas por proyecto, un panel de gimnasio donde se puede registrar un pago de prueba y su forma de trabajar. Diseño negro, blanco y verde lima con tipografía Switzer.">
-<meta name="description" content="Bryan Córdova, desarrollador en Lima. Paneles de gestión, webs editables e integraciones con APIs para negocios. Proyectos reales con código público.">
+<meta name="description" content="Prueba una reserva dental o registra un pago de gimnasio con datos ficticios. Explora cuatro proyectos con código público.">
 <meta property="og:title" content="Bryan Córdova · Webs y sistemas para negocios">
-<meta property="og:description" content="Paneles de gestión, webs editables e integraciones con APIs. Lima, Perú.">
+<meta property="og:description" content="Prueba una reserva dental o registra un pago de gimnasio con datos ficticios. Explora cuatro proyectos con código público.">
 <meta property="og:image" content="https://scordovaalfaro-coder.github.io/img/w-zv-movil.webp">
 <meta property="og:url" content="https://scordovaalfaro-coder.github.io/">
+<link rel="canonical" href="https://scordovaalfaro-coder.github.io/">
+<link rel="alternate" hreflang="es" href="https://scordovaalfaro-coder.github.io/">
 <link rel="alternate" hreflang="en" href="https://scordovaalfaro-coder.github.io/en/">
 <link rel="preload" href="fonts/switzer-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/switzer-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -88,40 +89,72 @@ img{display:block;max-width:100%;height:auto}
   .core .btn{width:100%}
   .top nav{gap:16px}.top nav a.opt{display:none}
 }
+
+/* Atajos a las dos pruebas. El anillo deja un corredor de lectura y tacto. */
+.skip{position:absolute;z-index:8;top:8px;left:16px;background:var(--accent);color:var(--bg);padding:12px 16px;transform:translateY(-160%)}
+.skip:focus{transform:none}
+.quick{display:flex;justify-content:center;gap:18px;margin-top:6px;max-width:100%;font-size:15px}
+.quick a{display:inline-flex;align-items:center;min-height:44px;font-weight:500;text-decoration-thickness:1px;text-underline-offset:5px;text-decoration-color:var(--muted)}
+.quick a:hover{color:var(--accent);text-decoration-color:currentColor}
+.core .btn{margin-top:20px}
+.lede{margin-top:18px;max-width:39ch}
+.hero{min-height:clamp(800px,100svh,1200px)}
+.core{width:min(620px,55vw);top:51%}
+.hero h1{font-size:clamp(42px,5.1vw,78px)}
+@media(min-width:761px) and (max-width:1050px){.hero{min-height:max(780px,96svh)}.lede{font-size:17px;max-width:36ch}.core{width:51vw}}
+@media(max-width:760px){
+  .top{padding:14px max(14px,3.6vw);font-size:clamp(13px,3.6vw,17px)}
+  .top b{white-space:nowrap}.top nav{gap:clamp(9px,3.2vw,17px)}
+  .hero{min-height:clamp(748px,100svh,940px)}
+  .core{width:min(86%,450px);top:51%}
+  .hero h1{font-size:clamp(30px,10.1vw,52px)}
+  .core .after{width:100%}
+  .lede{font-size:clamp(16px,4vw,18px);margin-top:14px;max-width:33ch}
+  .core .btn{width:auto;min-height:48px;padding:0 22px;margin-top:17px;font-size:16px}
+  .quick{font-size:clamp(13px,3.7vw,15px);gap:16px;margin-top:2px}
+  .ring{top:51%;height:clamp(600px,108vw,690px);transform:translateY(-50%)}
+  .ring li:not(.wide-only){top:var(--qy);left:var(--qx);width:clamp(52px,15vw,82px)}
+  .ring li:not(.wide-only):nth-of-type(4n+1){width:clamp(67px,20vw,95px)}
+  .tile.e a{overflow-wrap:anywhere}
+}
+@media(max-width:370px){.top nav a[href="#contacto"]{display:none}.top nav{gap:18px}.quick{gap:12px}}
+@media(hover:none){.hero.dim .ring li{opacity:1}.ring a:hover img{transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
 </style>
 <header class="hero" id="inicio">
-  <div class="top"><b>Bryan Córdova</b><nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a class="opt" href="#como-trabajo">Cómo trabajo</a><a href="#contacto">Contacto</a><a href="en/" lang="en" hreflang="en">English</a></nav></div>
+  <a href="#demos" class="skip">Ir a las demos</a><div class="top"><b>Bryan Córdova</b><nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a class="opt" href="#como-trabajo">Cómo trabajo</a><a href="#contacto">Contacto</a><a href="en/" lang="en" hreflang="en">English</a></nav></div>
   <ul class="ring" aria-label="Pantallas de mis proyectos">
-    <li data-p="zv" style="--x:50.00%;--y:15.60%;--w:clamp(64px,6.94vw,125px);--r:0.0deg;--mx:50.00%;--my:calc(50% + -66.00vw);--mw:64px;--mr:0.0deg;--ar:640/480;--n:0"><a href="#zona-vip"><img src="img/zv-panel.webp" width="640" height="480" alt="Panel de Zona VIP Gym: socios activos, clases e ingresos del mes"></a></li>
+    <li data-p="zv" style="--qx:50.0%;--qy:8.0%;--x:50.00%;--y:15.60%;--w:clamp(64px,6.94vw,125px);--r:0.0deg;--mx:50.00%;--my:calc(50% + -66.00vw);--mw:64px;--mr:0.0deg;--ar:640/480;--n:0"><a href="#zona-vip"><img src="img/zv-panel.webp" width="640" height="480" alt="Panel de Zona VIP Gym: socios activos, clases e ingresos del mes"></a></li>
     <li class="wide-only" data-p="fb" style="--x:60.07%;--y:16.77%;--w:clamp(64px,7.84vw,141px);--r:8.4deg;--mx:50.00%;--my:calc(50% + -66.00vw);--mw:64px;--mr:0.0deg;--ar:640/480;--n:1"><a href="#futbol"><img src="img/fb-1.webp" width="640" height="480" alt="Servidor de fútbol, datos de ejemplo: alineaciones"></a></li>
-    <li data-p="mep" style="--x:69.45%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:17.7deg;--mx:83.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:30.0deg;--ar:640/480;--n:2"><a href="#web-wordpress"><img src="img/mep-0.webp" width="640" height="480" alt="Web de práctica para consultora: inicio"></a></li>
+    <li data-p="mep" style="--qx:83.0%;--qy:8.0%;--x:69.45%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:17.7deg;--mx:83.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:30.0deg;--ar:640/480;--n:2"><a href="#web-wordpress"><img src="img/mep-0.webp" width="640" height="480" alt="Web de práctica para consultora: inicio"></a></li>
     <li class="wide-only" data-p="zv" style="--x:77.51%;--y:25.68%;--w:clamp(64px,9.40vw,169px);--r:29.0deg;--mx:83.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:30.0deg;--ar:400/533;--n:3"><a href="#zona-vip"><img src="img/zv-movil-0.webp" width="400" height="533" alt="Zona VIP Gym en el celular: resumen"></a></li>
-    <li data-p="fb" style="--x:83.69%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:107.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:30.0deg;--ar:420/540;--n:4"><a href="#futbol"><img src="img/fbm-0.webp" width="420" height="540" alt="Servidor de fútbol en el celular, datos de ejemplo: partidos por fecha"></a></li>
+    <li data-p="fb" style="--qx:107.2%;--qy:16.0%;--x:83.69%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:107.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:30.0deg;--ar:420/540;--n:4"><a href="#futbol"><img src="img/fbm-0.webp" width="420" height="540" alt="Servidor de fútbol en el celular, datos de ejemplo: partidos por fecha"></a></li>
     <li class="wide-only" data-p="mep" style="--x:87.57%;--y:41.10%;--w:clamp(64px,10.30vw,185px);--r:30.0deg;--mx:107.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:30.0deg;--ar:640/480;--n:5"><a href="#web-wordpress"><img src="img/mep-editor.webp" width="640" height="480" alt="Web de práctica abierta en el editor Elementor"></a></li>
-    <li data-p="zv" style="--x:88.90%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:116.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:6"><a href="#zona-vip"><img src="img/zv-socios.webp" width="640" height="480" alt="Lista de socios y membresías de Zona VIP Gym"></a></li>
+    <li data-p="zv" style="--qx:116.0%;--qy:50.0%;--x:88.90%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:116.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:6"><a href="#zona-vip"><img src="img/zv-socios.webp" width="640" height="480" alt="Lista de socios y membresías de Zona VIP Gym"></a></li>
     <li class="wide-only" data-p="fb" style="--x:87.57%;--y:58.90%;--w:clamp(64px,10.30vw,185px);--r:-30.0deg;--mx:116.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:507/380;--n:7"><a href="#futbol"><img src="img/fb-5.webp" width="507" height="380" alt="Servidor de fútbol, datos de ejemplo: tabla de posiciones"></a></li>
-    <li data-p="mep" style="--x:83.69%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:107.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:-30.0deg;--ar:390/520;--n:8"><a href="#web-wordpress"><img src="img/mepm-0.webp" width="390" height="520" alt="Web de práctica en el celular: inicio"></a></li>
+    <li data-p="mep" style="--qx:107.2%;--qy:84.0%;--x:83.69%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:107.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:-30.0deg;--ar:390/520;--n:8"><a href="#web-wordpress"><img src="img/mepm-0.webp" width="390" height="520" alt="Web de práctica en el celular: inicio"></a></li>
     <li class="wide-only" data-p="zv" style="--x:77.51%;--y:74.32%;--w:clamp(64px,9.91vw,178px);--r:-29.0deg;--mx:107.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:-30.0deg;--ar:640/480;--n:9"><a href="#zona-vip"><img src="img/zv-finanzas.webp" width="640" height="480" alt="Finanzas de Zona VIP Gym por día, semana, quincena, mes y año"></a></li>
-    <li data-p="fb" style="--x:69.45%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:-17.7deg;--mx:83.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:-30.0deg;--ar:640/480;--n:10"><a href="#futbol"><img src="img/fb-2.webp" width="640" height="480" alt="Servidor de fútbol, datos de ejemplo: estadísticas y xG"></a></li>
+    <li data-p="fb" style="--qx:83.0%;--qy:92.0%;--x:69.45%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:-17.7deg;--mx:83.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:-30.0deg;--ar:640/480;--n:10"><a href="#futbol"><img src="img/fb-2.webp" width="640" height="480" alt="Servidor de fútbol, datos de ejemplo: estadísticas y xG"></a></li>
     <li class="wide-only" data-p="mep" style="--x:60.07%;--y:83.23%;--w:clamp(64px,10.36vw,186px);--r:-8.4deg;--mx:83.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:-30.0deg;--ar:640/480;--n:11"><a href="#web-wordpress"><img src="img/mep-1.webp" width="640" height="480" alt="Web de práctica: sección de disciplinas"></a></li>
-    <li data-p="zv" style="--x:50.00%;--y:84.40%;--w:clamp(64px,10.42vw,188px);--r:0.0deg;--mx:50.00%;--my:calc(50% + 66.00vw);--mw:88px;--mr:0.0deg;--ar:400/533;--n:12"><a href="#zona-vip"><img src="img/zv-movil-1.webp" width="400" height="533" alt="Zona VIP Gym en el celular: socios"></a></li>
+    <li data-p="zv" style="--qx:50.0%;--qy:92.0%;--x:50.00%;--y:84.40%;--w:clamp(64px,10.42vw,188px);--r:0.0deg;--mx:50.00%;--my:calc(50% + 66.00vw);--mw:88px;--mr:0.0deg;--ar:400/533;--n:12"><a href="#zona-vip"><img src="img/zv-movil-1.webp" width="400" height="533" alt="Zona VIP Gym en el celular: socios"></a></li>
     <li class="wide-only" data-p="fb" style="--x:39.93%;--y:83.23%;--w:clamp(64px,10.36vw,186px);--r:8.4deg;--mx:50.00%;--my:calc(50% + 66.00vw);--mw:88px;--mr:0.0deg;--ar:420/560;--n:13"><a href="#futbol"><img src="img/fbm-1.webp" width="420" height="560" alt="Servidor de fútbol en el celular, datos de ejemplo: alineaciones"></a></li>
-    <li data-p="tu" style="--x:30.55%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:17.7deg;--mx:17.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:30.0deg;--ar:420/552;--n:14"><a href="#agenda-dental"><img src="img/tu-paciente.webp" width="420" height="552" alt="Agenda dental: el paciente reserva su cita desde el celular"></a></li>
+    <li data-p="tu" style="--qx:17.0%;--qy:92.0%;--x:30.55%;--y:79.79%;--w:clamp(64px,10.18vw,183px);--r:17.7deg;--mx:17.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:30.0deg;--ar:420/552;--n:14"><a href="#agenda-dental"><img src="img/tu-paciente.webp" width="420" height="552" alt="Agenda dental: el paciente reserva su cita desde el celular"></a></li>
     <li class="wide-only" data-p="zv" style="--x:22.49%;--y:74.32%;--w:clamp(64px,9.91vw,178px);--r:29.0deg;--mx:17.00%;--my:calc(50% + 57.16vw);--mw:86px;--mr:30.0deg;--ar:640/480;--n:15"><a href="#zona-vip"><img src="img/zv-pagos.webp" width="640" height="480" alt="Pagos recientes y ventas extra del mes en Zona VIP Gym"></a></li>
-    <li data-p="tu" style="--x:16.31%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:-7.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:30.0deg;--ar:640/413;--n:16"><a href="#agenda-dental"><img src="img/tu-agenda.webp" width="640" height="413" alt="Agenda dental, datos ficticios: citas del día por profesional"></a></li>
+    <li data-p="tu" style="--qx:-7.2%;--qy:84.0%;--x:16.31%;--y:67.20%;--w:clamp(64px,9.95vw,179px);--r:30.0deg;--mx:-7.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:30.0deg;--ar:640/413;--n:16"><a href="#agenda-dental"><img src="img/tu-agenda.webp" width="640" height="413" alt="Agenda dental, datos ficticios: citas del día por profesional"></a></li>
     <li class="wide-only" data-p="mep" style="--x:12.43%;--y:58.90%;--w:clamp(64px,10.30vw,185px);--r:30.0deg;--mx:-7.16%;--my:calc(50% + 33.00vw);--mw:82px;--mr:30.0deg;--ar:390/520;--n:17"><a href="#web-wordpress"><img src="img/mepm-1.webp" width="390" height="520" alt="Web de práctica en el celular: disciplinas"></a></li>
-    <li data-p="zv" style="--x:11.10%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:-16.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:18"><a href="#zona-vip"><img src="img/zv-login.webp" width="640" height="480" alt="Inicio de sesión del panel de Zona VIP Gym"></a></li>
+    <li data-p="zv" style="--qx:-16.0%;--qy:50.0%;--x:11.10%;--y:50.00%;--w:clamp(64px,10.42vw,188px);--r:30.0deg;--mx:-16.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:18"><a href="#zona-vip"><img src="img/zv-login.webp" width="640" height="480" alt="Inicio de sesión del panel de Zona VIP Gym"></a></li>
     <li class="wide-only" data-p="fb" style="--x:12.43%;--y:41.10%;--w:clamp(64px,10.30vw,185px);--r:-30.0deg;--mx:-16.00%;--my:calc(50% + 0.00vw);--mw:76px;--mr:30.0deg;--ar:640/480;--n:19"><a href="#futbol"><img src="img/fb-3.webp" width="640" height="480" alt="Servidor de fútbol, datos de ejemplo: eventos del partido"></a></li>
-    <li data-p="tu" style="--x:16.31%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:-7.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:-30.0deg;--ar:440/314;--n:20"><a href="#agenda-dental"><img src="img/tu-recordatorio.webp" width="440" height="314" alt="Agenda dental: recordatorio de WhatsApp listo para confirmar"></a></li>
+    <li data-p="tu" style="--qx:-7.2%;--qy:16.0%;--x:16.31%;--y:32.80%;--w:clamp(64px,9.95vw,179px);--r:-30.0deg;--mx:-7.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:-30.0deg;--ar:440/314;--n:20"><a href="#agenda-dental"><img src="img/tu-recordatorio.webp" width="440" height="314" alt="Agenda dental: recordatorio de WhatsApp listo para confirmar"></a></li>
     <li class="wide-only" data-p="zv" style="--x:22.49%;--y:25.68%;--w:clamp(64px,9.40vw,169px);--r:-29.0deg;--mx:-7.16%;--my:calc(50% + -33.00vw);--mw:70px;--mr:-30.0deg;--ar:400/533;--n:21"><a href="#zona-vip"><img src="img/zv-movil-2.webp" width="400" height="533" alt="Zona VIP Gym en el celular: finanzas"></a></li>
-    <li data-p="tu" style="--x:30.55%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:-17.7deg;--mx:17.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:-30.0deg;--ar:420/560;--n:22"><a href="#agenda-dental"><img src="img/tu-movil.webp" width="420" height="560" alt="Agenda dental en el celular"></a></li>
+    <li data-p="tu" style="--qx:17.0%;--qy:8.0%;--x:30.55%;--y:20.21%;--w:clamp(64px,8.68vw,156px);--r:-17.7deg;--mx:17.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:-30.0deg;--ar:420/560;--n:22"><a href="#agenda-dental"><img src="img/tu-movil.webp" width="420" height="560" alt="Agenda dental en el celular"></a></li>
     <li class="wide-only" data-p="mep" style="--x:39.93%;--y:16.77%;--w:clamp(64px,7.84vw,141px);--r:-8.4deg;--mx:17.00%;--my:calc(50% + -57.16vw);--mw:66px;--mr:-30.0deg;--ar:640/480;--n:23"><a href="#web-wordpress"><img src="img/mep-2.webp" width="640" height="480" alt="Web de práctica: plano interactivo por especialidad"></a></li>
   </ul>
   <div class="core">
     <h1 class="lines"><span class="line"><span data-line style="--i:0">Webs y sistemas</span></span><span class="line"><span data-line style="--i:1">para negocios</span></span></h1>
     <div class="after">
-      <p class="lede" id="lede" aria-live="polite">Soy Bryan Córdova, desarrollador en Lima. Hago paneles de gestión, webs editables e integraciones con APIs.</p>
+      <p class="lede" id="lede" aria-live="polite">Soy Bryan Córdova, desarrollador en Lima. Creo sistemas de reservas, paneles de pagos y webs que puedes editar tú mismo.</p>
       <a class="btn" href="#contacto">Cuéntame tu proyecto</a>
+      <nav id="demos" tabindex="-1" class="quick" aria-label="Probar demos"><a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/">Agenda dental</a><a href="#probar">Pago de gimnasio</a></nav>
     </div>
   </div>
 </header>
@@ -136,6 +169,11 @@ img{display:block;max-width:100%;height:auto}
 .strip figure{flex:0 0 72.6vw;margin:0;scroll-snap-align:center;aspect-ratio:1046/600;background:var(--field-step);overflow:clip}
 .strip img,.strip video{display:block;width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform 700ms var(--ease-soft)}
 .strip figure:hover img{transform:scale(1.02)}
+#agenda-dental .strip figure{position:relative}
+.live-preview:not([hidden]){display:block;position:absolute;inset:0;overflow:hidden;background:#f5f8f8}
+.live-preview iframe{display:block;border:0;pointer-events:none;transform-origin:0 0}
+.live-preview:focus-visible{outline:3px solid #0f766e;outline-offset:-4px}
+.live-preview:hover{box-shadow:inset 0 0 0 2px #0f766e}
 .strip-nav{grid-column:10/13;grid-row:1/3;display:flex;gap:8px;justify-content:flex-end;align-self:start}
 .strip-nav button{width:48px;height:48px;border:0;background:var(--field-step);color:var(--field-ink);font:inherit;cursor:pointer;transition:background-color 160ms,transform 160ms var(--ease-out)}
 .strip-nav button:hover{background:var(--accent)}.strip-nav button:active{transform:scale(.94)}
@@ -152,7 +190,11 @@ img{display:block;max-width:100%;height:auto}
 .dot.half{background:#c98a00}
 @media (max-width:760px){
   .strip{gap:10px;padding:0 11vw}
-  .strip figure{flex-basis:78vw;aspect-ratio:4/5}
+  .strip figure{flex-basis:84vw;aspect-ratio:1046/600}
+  .strip{padding-inline:8vw}
+  #agenda-dental .strip figure{aspect-ratio:390/720}
+  .strip img,.strip video{object-fit:contain;object-position:center}
+  .go a{min-height:44px}
   .facts{grid-template-columns:1fr 1fr;row-gap:6px}
   .strip-nav{grid-column:1/-1;grid-row:1;justify-content:flex-start;margin-bottom:10px}
   .facts h3{grid-column:1/2;grid-row:2}.facts .yr{grid-column:2/3;grid-row:2}.facts .st{grid-column:1/2;grid-row:3}.facts .cl{grid-column:2/3;grid-row:3}
@@ -174,16 +216,16 @@ img{display:block;max-width:100%;height:auto}
       <h3 id="t-zona-vip" data-reveal>Zona VIP Gym <span>panel de gestión</span></h3>
       <p class="st" data-reveal style="--d:1"><span class="dot"></span>Funcional</p>
       <p class="yr" data-reveal style="--d:2">2026</p>
-      <p class="cl" data-reveal style="--d:3">Gimnasio en Lima, con su permiso</p>
-      <p class="desc" data-reveal style="--d:2">La administración registra socios y pagos en efectivo, Yape, Plin o tarjeta; el sistema calcula vencimientos y muestra los ingresos del día, la semana, la quincena, el mes y el año. Se instala en el celular como una app. <span style="color:var(--field-muted)">Node.js, Express, PostgreSQL, JWT.</span></p>
-      <p class="go" data-reveal style="--d:3"><a href="https://github.com/scordovaalfaro-coder/zona-vip-gym-panel">Ver el código en GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
+      <p class="cl" data-reveal style="--d:3">Encargo de un gimnasio de Lima</p>
+      <p class="desc" data-reveal style="--d:2">La administración registra socios y pagos en efectivo, Yape, Plin o tarjeta. El sistema calcula vencimientos y muestra los ingresos del día, la semana, la quincena, el mes y el año. Se instala en el celular como una app. <span style="color:var(--field-muted)">Node.js, Express, PostgreSQL, JWT.</span></p>
+      <p class="go" data-reveal style="--d:3"><a href="#probar">Simular un pago</a> <a href="https://github.com/scordovaalfaro-coder/zona-vip-gym-panel">Ver el código en GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
     </div>
   </article>
   <article class="proj" id="agenda-dental" aria-labelledby="t-agenda-dental">
     <div class="strip" tabindex="0" aria-label="Capturas de Agenda dental" data-reveal>
-      <figure><img src="img/w-tu-paciente.webp" width="1100" height="631" loading="lazy" alt="Vista del paciente para reservar una cita"></figure>
-      <figure><img src="img/w-tu-agenda.webp" width="1100" height="631" loading="lazy" alt="Agenda dental con una reserva nueva desde la web, datos ficticios"></figure>
-      <figure><img src="img/w-tu-dia.webp" width="1100" height="582" loading="lazy" alt="Citas de mañana por profesional, con huecos libres"></figure>
+      <figure><img src="img/w-tu-paciente.webp" width="1100" height="631" loading="lazy" alt="Vista del paciente para reservar una cita"><a class="live-preview" href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/#paciente" aria-label="Probar la reserva como paciente" hidden></a></figure>
+      <figure><img src="img/w-tu-agenda.webp" width="1100" height="631" loading="lazy" alt="Agenda dental con una reserva nueva desde la web, datos ficticios"><a class="live-preview" href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/" aria-label="Explorar la agenda en recepción" hidden></a></figure>
+      
     </div>
     <div class="facts">
       <div class="strip-nav"><button class="prev" type="button" aria-label="Captura anterior de Agenda dental">&#8592;</button><button class="next" type="button" aria-label="Captura siguiente de Agenda dental">&#8594;</button></div>
@@ -191,14 +233,14 @@ img{display:block;max-width:100%;height:auto}
       <p class="st" data-reveal style="--d:1"><span class="dot"></span>Demo en vivo, datos ficticios</p>
       <p class="yr" data-reveal style="--d:2">2026</p>
       <p class="cl" data-reveal style="--d:3">Demostración para consultorios</p>
-      <p class="desc" data-reveal style="--d:2">La recepción ve las citas del día por profesional, confirma con recordatorios de WhatsApp y llena los huecos libres. El paciente reserva desde el celular y su cita aparece al momento en la agenda. Puedes probarla ahora mismo. <span style="color:var(--field-muted)">HTML, CSS y JavaScript.</span></p>
-      <p class="go" data-reveal style="--d:3"><a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/">Probar la demo <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a> <a href="https://github.com/scordovaalfaro-coder/turnos-consultorio-demo">Ver el código en GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
+      <p class="desc" data-reveal style="--d:2">Reserva una cita como paciente y comprueba cómo aparece en recepción. Busca la cita por nombre, cambia su horario y prepara un recordatorio para copiar. La demo usa datos ficticios y se reinicia al recargar. <span style="color:var(--field-muted)">HTML, CSS y JavaScript.</span></p>
+      <p class="go" data-reveal style="--d:3"><a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/">Abrir la agenda <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a> <a href="https://scordovaalfaro-coder.github.io/turnos-consultorio-demo/#paciente">Reservar como paciente</a> <a href="https://github.com/scordovaalfaro-coder/turnos-consultorio-demo">Ver el código en GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
     </div>
   </article>
   <article class="proj" id="futbol" aria-labelledby="t-futbol">
     <div class="strip" tabindex="0" aria-label="Capturas de Football MCP Server" data-reveal>
       <figure><img src="img/w-fb-h2h.webp" width="829" height="476" loading="lazy" alt="Historial entre dos equipos, datos de ejemplo"></figure>
-      <figure><video src="img/futbol-demo.mp4" poster="img/futbol-demo.webp" width="1046" height="600" muted loop playsinline autoplay preload="metadata" aria-label="Video: la página de prueba del servidor consultando forma reciente, historial, estadísticas y tabla, con datos de ejemplo"></video></figure>
+      <figure><video controls src="img/futbol-demo.mp4" poster="img/futbol-demo.webp" width="1046" height="600" muted loop playsinline preload="metadata" aria-label="Video: la página de prueba del servidor consultando forma reciente, historial, estadísticas y tabla, con datos de ejemplo"></video></figure>
       <figure><img src="img/w-fb-stats.webp" width="829" height="476" loading="lazy" alt="Estadísticas de un partido con xG, datos de ejemplo"></figure>
       <figure><img src="img/w-fb-tabla.webp" width="660" height="379" loading="lazy" alt="Tabla de posiciones, datos de ejemplo"></figure>
     </div>
@@ -208,7 +250,7 @@ img{display:block;max-width:100%;height:auto}
       <p class="st" data-reveal style="--d:1"><span class="dot half"></span>Funciona con datos de ejemplo</p>
       <p class="yr" data-reveal style="--d:2">2026</p>
       <p class="cl" data-reveal style="--d:3">Proyecto propio</p>
-      <p class="desc" data-reveal style="--d:2">Un servidor que le permite a Claude consultar fútbol: partidos, alineaciones, estadísticas, historial y tablas de API-Football. Trece herramientas, una página para probarlas y 126 pruebas automáticas. Falta probarlo con la API real. <span style="color:var(--field-muted)">TypeScript, Node.js, MCP, Vitest, Docker.</span></p>
+      <p class="desc" data-reveal style="--d:2">Claude puede consultar partidos, alineaciones y tablas con 13 herramientas. El proyecto incluye una página de prueba y 126 pruebas automáticas con datos simulados. Falta validar la conexión con API-Football en vivo. <span style="color:var(--field-muted)">TypeScript, Node.js, MCP, Vitest, Docker.</span></p>
       <p class="go" data-reveal style="--d:3"><a href="https://github.com/scordovaalfaro-coder/football-mcp-server">Ver el código en GitHub <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9h12M10 4l5 5-5 5"/></svg></a></p>
     </div>
   </article>
@@ -326,8 +368,8 @@ img{display:block;max-width:100%;height:auto}
   <div class="try" id="probar">
     <div class="txt">
       <h2 data-reveal>Registra un pago</h2>
-      <p data-reveal style="--d:1">Así registra la administración de Zona VIP un pago: el socio, el plan y cómo pagó. El sistema calcula el vencimiento y suma el ingreso del día.</p>
-      <p data-reveal style="--d:2">Pruébalo con cualquier nombre. Es una demostración en tu navegador: los datos son de ejemplo y no se guarda nada.</p>
+      <p data-reveal style="--d:1">Elige un plan y un medio de pago. Al registrar el pago verás la fecha de vencimiento de la membresía y el nuevo total del día.</p>
+      <p data-reveal style="--d:2">Prueba con un nombre ficticio. Esta simulación se reinicia al recargar y no realiza cobros.</p>
     </div>
     <div class="demo" data-reveal style="--d:2">
       <div data-ui class="zv">
@@ -338,7 +380,7 @@ img{display:block;max-width:100%;height:auto}
           <div class="kpi"><small>Por Yape</small><strong id="k-yape">S/ 80</strong></div>
         </div>
         <form id="pay" novalidate>
-          <div><label for="p-name">Socio</label><input id="p-name" name="nombre" autocomplete="off" placeholder="Nombre del socio" value="Lucía Ramos"></div>
+          <div><label for="p-name">Socio</label><input id="p-name" name="nombre" maxlength="40" autocomplete="off" placeholder="Nombre del socio" value="Lucía Ramos"></div>
           <fieldset><legend>Método</legend><div class="chips" id="p-met">
             <label><input type="radio" name="metodo" value="Efectivo">Efectivo</label>
             <label><input type="radio" name="metodo" value="Yape" checked>Yape</label>
@@ -349,7 +391,7 @@ img{display:block;max-width:100%;height:auto}
             <label><input type="radio" name="plan" value="Matrícula mensual|80|30" checked>Mensual · S/ 80</label>
             <label><input type="radio" name="plan" value="Matrícula quincenal|50|15">Quincenal · S/ 50</label>
             <label><input type="radio" name="plan" value="Matrícula semanal|25|7">Semanal · S/ 25</label>
-            <label><input type="radio" name="plan" value="Pase EX LOCAL|15|1">Pase del día · S/ 15</label>
+            <label><input type="radio" name="plan" value="Pase del día|15|1">Pase del día · S/ 15</label>
           </div></fieldset>
           <div class="row"><button type="submit">Registrar pago</button><span class="msg" id="p-msg" role="status">Vence el <b id="p-vence">en 30 días</b></span></div>
         </form>
@@ -460,7 +502,7 @@ mep-wordpress-demo $ npm test
       <dl><div><dt>Vivo en</dt><dd>Lima, Perú</dd></div><div><dt>Estudio</dt><dd>Ingeniería de Software, UPC</dd></div><div><dt>Trabajo</dt><dd>Freelance, por proyecto</dd></div></dl>
     </div>
     <div>
-      <p class="para" data-reveal style="--d:1">Estudio Ingeniería de Software en la UPC y desarrollo para negocios reales. Me gusta partir del problema concreto: cómo cobra un gimnasio, cómo actualiza su web una consultora, qué datos necesita alguien para decidir.</p>
+      <p class="para" data-reveal style="--d:1">Estudio Ingeniería de Software en la UPC y desarrollo para negocios reales. Empiezo por entender cómo se cobra una membresía, se reserva una cita o se actualiza una web. Después diseño y pruebo el recorrido completo.</p>
       <p class="para" data-reveal style="--d:2">Uso asistentes de IA como herramienta de desarrollo, y reviso cada entrega con pruebas antes de mostrarla. En cada proyecto digo qué funciona hoy y qué falta.</p>
     </div>
   </div>
@@ -520,11 +562,11 @@ mep-wordpress-demo $ npm test
   </div>
   <h2 id="h-contact" data-reveal>Cuéntame tu proyecto</h2>
   <form class="bar3" id="mail" action="https://wa.me/51923200764" method="get" data-reveal style="--d:1">
-    <label class="sr" for="c-name">Tu nombre</label><input id="c-name" name="nombre" placeholder="Tu nombre" autocomplete="name">
+    <label class="sr" for="c-name">Tu nombre</label><input id="c-name" name="nombre" maxlength="60" placeholder="Tu nombre" autocomplete="name">
     <label class="sr" for="c-need">Qué necesitas</label><input id="c-need" name="necesito" placeholder="Qué necesitas" autocomplete="off">
     <button type="submit">Escribirme por WhatsApp</button>
   </form>
-  <div class="small3"><p>Se abre WhatsApp con tu mensaje listo para enviar. El precio depende de lo que necesites; lo conversamos sin compromiso.</p><p>O escríbeme a <a href="https://wa.me/51923200764?text=Hola%20Bryan%2C%20vi%20tu%20portafolio%20y%20quiero%20contarte%20sobre%20un%20proyecto.">WhatsApp, 923 200 764</a> o a <a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro@gmail.com</a></p></div>
+  <div class="small3"><p>Se abre WhatsApp con tu mensaje listo para enviar. El precio depende del alcance. Lo conversamos sin compromiso.</p><p>O escríbeme a <a href="https://wa.me/51923200764?text=Hola%20Bryan%2C%20vi%20tu%20portafolio%20y%20quiero%20contarte%20sobre%20un%20proyecto.">WhatsApp, 923 200 764</a> o a <a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro@gmail.com</a></p></div>
 </section>
 </main>
 
@@ -561,7 +603,7 @@ footer{background:var(--bg);padding:10px}
 <script>
 {
   // Reveal once on entry
-  const io = new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
+  const io = !window.IntersectionObserver ? {observe:el=>el.classList.add("is-in")} : new IntersectionObserver((es) => { for (const e of es) if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } }, { rootMargin: '0px 0px -10% 0px', threshold: 0.1 });
   document.querySelectorAll('[data-reveal]').forEach((el) => io.observe(el));
 
   // Hero: pointing at a frame names its project
@@ -572,12 +614,36 @@ footer{background:var(--bg);padding:10px}
   const items = [...hero.querySelectorAll('.ring li')];
   const on = (li) => { const p = li.dataset.p; hero.classList.add('dim'); items.forEach((x) => x.classList.toggle('on', x.dataset.p === p)); lede.innerHTML = names[p]; };
   const off = () => { hero.classList.remove('dim'); items.forEach((x) => x.classList.remove('on')); lede.innerHTML = base; };
-  items.forEach((li) => { li.addEventListener('pointerenter', () => on(li)); li.addEventListener('pointerleave', off); li.addEventListener('focusin', () => on(li)); li.addEventListener('focusout', off); });
+  items.forEach((li) => { li.addEventListener('pointerenter', (e) => { if(e.pointerType === 'mouse') on(li); }); li.addEventListener('pointerleave', off); li.addEventListener('focusin', () => on(li)); li.addEventListener('focusout', off); });
 
+  // Scale the public demo inside a link. Keep the still previews offline.
+  if (location.protocol==='https:' && 'ResizeObserver' in window){
+    document.querySelectorAll('.live-preview').forEach(link=>{
+      const preview=document.createElement('iframe');
+      preview.title=link.getAttribute('aria-label');
+      preview.tabIndex=-1;
+      preview.setAttribute('aria-hidden','true');
+      preview.setAttribute('inert','');
+      preview.setAttribute('sandbox','allow-scripts');
+      preview.setAttribute('scrolling','no');
+      preview.loading='lazy';
+      preview.src=link.href;
+      link.appendChild(preview);link.hidden=false;
+      const resize=()=>{
+        const w=link.clientWidth;
+        if(!w)return;
+        const target=link.clientHeight>w?390:1440;
+        preview.width=target;
+        preview.height=Math.ceil(link.clientHeight*target/w);
+        preview.style.transform='scale('+(w/target)+')';
+      };
+      new ResizeObserver(resize).observe(link);resize();
+    });
+  }
   // Work strips: start on the second picture so both neighbours show
   document.querySelectorAll('.strip').forEach((s) => {
     const figs = s.querySelectorAll('figure');
-    const go = (i) => { const f = figs[Math.max(0, Math.min(figs.length - 1, i))]; s.scrollTo({ left: f.offsetLeft - (s.clientWidth - f.clientWidth) / 2, behavior: 'smooth' }); };
+    const go = (i) => { const f = figs[(i + figs.length) % figs.length]; s.scrollTo({ left: f.offsetLeft - (s.clientWidth - f.clientWidth) / 2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' }); };
     const cur = () => { let best = 0, d = Infinity; figs.forEach((f, i) => { const c = f.offsetLeft + f.clientWidth / 2 - s.scrollLeft - s.clientWidth / 2; if (Math.abs(c) < d) { d = Math.abs(c); best = i; } }); return best; };
     if (figs[1]) s.scrollLeft = figs[1].offsetLeft - (s.clientWidth - figs[1].clientWidth) / 2;
     const nav = s.parentElement.querySelector('.strip-nav');
@@ -587,7 +653,7 @@ footer{background:var(--bg);padding:10px}
   });
 
   // Live panel: register a payment
-  const fmtDate = (days) => { const d = new Date(); d.setDate(d.getDate() + days); return d.toLocaleDateString('es-PE', { day: 'numeric', month: 'short' }); };
+  const fmtDate = (days) => { const d = new Date(Date.now()+days*86400000); return d.toLocaleDateString('es-PE', { day: 'numeric', month: 'short', timeZone:'America/Lima' }); };
   document.querySelectorAll('#p-rows td[data-days]').forEach((td) => { td.textContent = fmtDate(+td.dataset.days); });
   const form = document.getElementById('pay');
   const plan = () => form.querySelector('input[name=plan]:checked').value.split('|');
@@ -599,9 +665,9 @@ footer{background:var(--bg);padding:10px}
   const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const name = form.nombre.value.trim();
+    const name = form.elements.namedItem('nombre').value.trim();
     const msg = document.getElementById('p-msg');
-    if (!name) { msg.textContent = 'Escribe el nombre del socio para registrar el pago.'; form.nombre.focus(); return; }
+    if (!name) { msg.textContent = 'Escribe el nombre del socio para registrar el pago.'; form.elements.namedItem('nombre').focus(); return; }
     const [concepto, monto, dias] = plan();
     const met = form.querySelector('input[name=metodo]:checked').value;
     const tr = document.createElement('tr'); tr.className = 'new';
@@ -610,7 +676,7 @@ footer{background:var(--bg);padding:10px}
     total += +monto; count += 1; if (met === 'Yape') yape += +monto;
     flash(document.getElementById('k-total'), 'S/ ' + total); flash(document.getElementById('k-count'), String(count)); flash(document.getElementById('k-yape'), 'S/ ' + yape);
     msg.innerHTML = `Registrado: ${esc(name.slice(0, 40))}, S/ ${monto} por ${esc(met)}. Vence el <b>${fmtDate(+dias)}</b>`;
-    form.nombre.value = ''; form.nombre.focus();
+    form.elements.namedItem('nombre').value = ''; form.elements.namedItem('nombre').focus();
   });
 
   // Contact: open mail with the message ready
@@ -621,6 +687,18 @@ footer{background:var(--bg);padding:10px}
     const msg = 'Hola Bryan' + (n ? ', soy ' + n : '') + '. Vi tu portafolio' + (q ? ' y necesito ' + q : ' y quiero contarte sobre un proyecto') + '.';
     window.open('https://wa.me/51923200764?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
+
+  const clip=document.querySelector('.strip video');
+  if(clip && !matchMedia('(prefers-reduced-motion:reduce)').matches && window.IntersectionObserver){
+    const active=new IntersectionObserver(entries=>{
+      for(const entry of entries){
+        if(entry.isIntersecting && !clip.dataset.seen){
+          clip.dataset.seen='1';clip.play().catch(()=>{});
+        }else if(!entry.isIntersecting)clip.pause();
+      }
+    },{threshold:0.4});
+    active.observe(clip);
+  }
 
   // Local time in Lima
   const clock = document.getElementById('clock');
