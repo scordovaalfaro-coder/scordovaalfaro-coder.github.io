@@ -502,12 +502,12 @@ mep-wordpress-demo $ npm test
     <img src="img/mep-1.webp" width="640" height="480" loading="lazy" alt="">
   </div>
   <h2 id="h-contact" data-reveal>Cuéntame tu proyecto</h2>
-  <form class="bar3" id="mail" action="mailto:s.cordova.alfaro@gmail.com" method="get" enctype="text/plain" data-reveal style="--d:1">
+  <form class="bar3" id="mail" action="https://wa.me/51923200764" method="get" data-reveal style="--d:1">
     <label class="sr" for="c-name">Tu nombre</label><input id="c-name" name="nombre" placeholder="Tu nombre" autocomplete="name">
     <label class="sr" for="c-need">Qué necesitas</label><input id="c-need" name="necesito" placeholder="Qué necesitas" autocomplete="off">
-    <button type="submit">Escribirme por correo</button>
+    <button type="submit">Escribirme por WhatsApp</button>
   </form>
-  <div class="small3"><p>Se abre tu correo con el mensaje listo para enviar.</p><p>O escríbeme directo a <a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro@gmail.com</a></p></div>
+  <div class="small3"><p>Se abre WhatsApp con tu mensaje listo para enviar. El precio depende de lo que necesites; lo conversamos sin compromiso.</p><p>O escríbeme a <a href="https://wa.me/51923200764?text=Hola%20Bryan%2C%20vi%20tu%20portafolio%20y%20quiero%20contarte%20sobre%20un%20proyecto.">WhatsApp, 923 200 764</a> o a <a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro@gmail.com</a></p></div>
 </section>
 </main>
 
@@ -521,12 +521,12 @@ footer{background:var(--bg);padding:10px}
 .tile.n ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:4px}
 .tile.n a{text-decoration:none;padding:4px 0;display:inline-block;transition:color 160ms}.tile.n a:hover{color:var(--accent)}
 .tile.t p{color:var(--muted);font-size:var(--s-small)}.tile.t b{display:block;font-size:var(--step-lead);font-weight:500;color:var(--ink);font-variant-numeric:tabular-nums}
-.tile.e a{font-size:var(--step-body);font-weight:500;text-decoration:none;overflow-wrap:normal}.tile.e a:hover{color:var(--accent)}
+.tile.e .cx{display:flex;flex-direction:column;gap:6px}.tile.e a{font-size:var(--step-body);font-weight:500;text-decoration:none;overflow-wrap:normal}.tile.e a:hover{color:var(--accent)}
 .tile.w{grid-column:1/9;min-height:320px;background:var(--ink);color:var(--bg);align-items:center;justify-content:center}
 .tile.w p{font-size:9vw;font-weight:600;letter-spacing:-.05em;line-height:.9;white-space:nowrap}
 .tile.x{grid-column:9/13;min-height:320px;background:var(--accent);color:var(--accent-ink);text-decoration:none;transition:background-color 180ms}
 .tile.x:hover{background:#e9ffbe}.tile.x svg{align-self:flex-end;transition:transform 220ms var(--ease-out)}.tile.x:hover svg{transform:translate(4px,-4px)}
-.tile.x span{font-size:var(--step-lead);font-weight:600;letter-spacing:-.03em;line-height:1.05;max-width:10ch}
+.tile.x span{font-size:var(--step-lead);font-weight:600;letter-spacing:-.03em;line-height:1.05;max-width:14ch}
 @media (max-width:760px){footer{padding:6px}.tiles{grid-template-columns:1fr 1fr;gap:6px}.tile{min-height:150px;grid-column:auto!important}.tile.w,.tile.x{grid-column:1/-1!important;min-height:160px}.tile.w{order:-2}.tile.x{order:-1}.tile.w p{font-size:13vw}.tile.s{grid-column:1/-1!important}}
 </style>
 <footer>
@@ -535,9 +535,9 @@ footer{background:var(--bg);padding:10px}
     <div class="tile s"><p>Webs y sistemas a medida para negocios.</p><small>© 2026 Bryan Córdova. Las capturas usan datos de demostración.</small></div>
     <nav class="tile n" aria-label="Enlaces"><ul><li><a href="#proyectos">Proyectos</a></li><li><a href="#como-trabajo">Cómo trabajo</a></li><li><a href="#sobre-mi">Sobre mí</a></li><li><a href="https://github.com/scordovaalfaro-coder">GitHub</a></li><li><a href="https://www.linkedin.com/in/bryan-cordova-dev/">LinkedIn</a></li></ul></nav>
     <div class="tile t"><p>Lima, Perú</p><p>Hora local <b id="clock">—</b></p></div>
-    <div class="tile e"><small>Correo</small><a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro<wbr>@gmail.com</a></div>
+    <div class="tile e"><small>WhatsApp y correo</small><div class="cx"><a href="https://wa.me/51923200764?text=Hola%20Bryan%2C%20vi%20tu%20portafolio%20y%20quiero%20contarte%20sobre%20un%20proyecto.">923 200 764</a><a href="mailto:s.cordova.alfaro@gmail.com">s.cordova.alfaro<wbr>@gmail.com</a></div></div>
     <div class="tile w"><p>Bryan Córdova</p></div>
-    <a class="tile x" href="mailto:s.cordova.alfaro@gmail.com?subject=Proyecto"><span>Empecemos tu proyecto</span><svg width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M14 42 42 14M18 14h24v24"/></svg></a>
+    <a class="tile x" href="https://wa.me/51923200764?text=Hola%20Bryan%2C%20vi%20tu%20portafolio%20y%20quiero%20contarte%20sobre%20un%20proyecto."><span>Escríbeme por WhatsApp</span><svg width="56" height="56" viewBox="0 0 56 56" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M14 42 42 14M18 14h24v24"/></svg></a>
   </div>
 </footer>
 
@@ -601,9 +601,8 @@ footer{background:var(--bg);padding:10px}
     e.preventDefault();
     const n = document.getElementById('c-name').value.trim();
     const q = document.getElementById('c-need').value.trim();
-    const subject = 'Proyecto' + (n ? ' de ' + n : '');
-    const body = 'Hola Bryan,\n\n' + (q ? 'Necesito: ' + q + '\n\n' : 'Te escribo por un proyecto.\n\n') + (n ? n : '');
-    location.href = 'mailto:s.cordova.alfaro@gmail.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    const msg = 'Hola Bryan' + (n ? ', soy ' + n : '') + '. Vi tu portafolio' + (q ? ' y necesito ' + q : ' y quiero contarte sobre un proyecto') + '.';
+    window.open('https://wa.me/51923200764?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 
   // Local time in Lima
